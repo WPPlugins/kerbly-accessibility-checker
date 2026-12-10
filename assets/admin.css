@@ -1,0 +1,14 @@
+.kerbly-ac__form { margin: 1.2em 0 0.4em; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.kerbly-ac__form label { font-weight: 600; }
+.kerbly-ac__status { margin: 1em 0; min-height: 1.5em; font-weight: 600; }
+.kerbly-ac__status.is-error { color: #b32d2e; }
+.kerbly-ac__card { background: #fff; border: 1px solid #c3c4c7; border-radius: 4px; padding: 16px 20px; max-width: 760px; margin-bottom: 16px; }
+.kerbly-ac__score { display: flex; align-items: baseline; gap: 8px; }
+.kerbly-ac__score strong { font-size: 44px; line-height: 1; }
+.kerbly-ac__counts { margin: 10px 0 0; display: flex; flex-wrap: wrap; gap: 8px; padding: 0; list-style: none; }
+.kerbly-ac__counts li { background: #f0f0f1; border-radius: 3px; padding: 3px 9px; }
+.kerbly-ac__issue { border-top: 1px solid #dcdcde; padding: 10px 0; }
+.kerbly-ac__issue:first-of-type { border-top: 0; }
+.kerbly-ac__issue h4 { margin: 0 0 4px; }
+.kerbly-ac__tag { display: inline-block; font-size: 12px; font-weight: 600; background: #f0f0f1; border-radius: 3px; padding: 1px 7px; margin-right: 6px; }
+.kerbly-ac__issue p { margin: 4px 0 0; }
